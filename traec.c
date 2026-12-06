@@ -4,8 +4,8 @@ int main()
     int i, j, m, n;
     printf("Enter Dimention\n");
     scanf("%d %d", &m, &n);
-    int A[m][n];
 
+    int A[m][n];
     printf("Enter Matrix\n");
     for (i = 0; i < m; i++)
     {
